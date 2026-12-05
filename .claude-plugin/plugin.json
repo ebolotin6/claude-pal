@@ -1,0 +1,1 @@
+{ "name": "pal", "version": "0.1.0", "description": "/pal: Claude asks the local Llama and Mistral models for a consensus through PAL MCP and Ollama, then gives one combined answer" }

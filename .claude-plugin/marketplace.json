@@ -1,0 +1,5 @@
+{
+  "name": "claude-pal",
+  "owner": { "name": "local" },
+  "plugins": [{ "name": "pal", "source": "./" }]
+}

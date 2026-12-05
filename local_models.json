@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "model_name": "llama3.1-16k",
+      "aliases": ["llama", "llama3.1"],
+      "context_window": 16384,
+      "max_output_tokens": 4096,
+      "supports_extended_thinking": false,
+      "supports_json_mode": false,
+      "supports_function_calling": false,
+      "supports_images": false,
+      "max_image_size_mb": 0.0,
+      "description": "Meta Llama 3.1 8B, local via Ollama",
+      "intelligence_score": 6
+    },
+    {
+      "model_name": "mistral-nemo-16k",
+      "aliases": ["mistral", "nemo", "mistral-nemo"],
+      "context_window": 16384,
+      "max_output_tokens": 4096,
+      "supports_extended_thinking": false,
+      "supports_json_mode": false,
+      "supports_function_calling": false,
+      "supports_images": false,
+      "max_image_size_mb": 0.0,
+      "description": "Mistral Nemo 12B, local via Ollama",
+      "intelligence_score": 7
+    }
+  ]
+}
