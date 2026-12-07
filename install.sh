@@ -19,6 +19,8 @@ for pair in "llama3.1:8b llama3.1-16k" "mistral-nemo mistral-nemo-16k"; do
   ollama create "$2" -f "$tmp" > /dev/null
 done
 
+# PAL's old settings may hold provider keys: keep the first copy.
+[ ! -f "$pal/.env" ] || [ -f "$pal/.env.before-claude-pal" ] || cp -p "$pal/.env" "$pal/.env.before-claude-pal"
 { cat "$here/pal.env"; echo "CUSTOM_MODELS_CONFIG_PATH=$here/local_models.json"; } > "$pal/.env"
 
 claude plugin marketplace add "$here" > /dev/null 2>&1 || true  # fails when already added

@@ -1,6 +1,6 @@
 # PAL for Claude
 
-`/pal` makes Claude ask two models running on this Mac, Llama 3.1 (Meta) and Mistral Nemo (Mistral), for a consensus, then give one combined answer. The models are reached through [PAL MCP](https://github.com/BeehiveInnovations/pal-mcp-server) and [Ollama](https://ollama.com). No provider keys are set, so nothing leaves the Mac.
+`/pal` makes Claude ask two models running on this Mac, Llama 3.1 (Meta) and Mistral Nemo (Mistral), for a consensus, then give one combined answer. The models are reached through [PAL MCP](https://github.com/BeehiveInnovations/pal-mcp-server) and [Ollama](https://ollama.com). No provider keys are set, so PAL sends nothing off the Mac.
 
 ## Use
 
@@ -50,3 +50,5 @@ cd ~/pal-mcp-server && ./run-server.sh
 ```
 
 `PAL_DIR=<folder> ./install.sh` if PAL is somewhere else.
+
+`install.sh` replaces PAL's `.env`. The one it found first is kept beside it as `.env.before-claude-pal`.
